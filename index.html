@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Рафи" />
+    <meta name="theme-color" content="#8fd3ff" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Raffi's Construction Co.</title>
+    <meta name="description" content="Честит рожден ден, Рафи! Един малък строителен подарък." />
+    <meta property="og:title" content="Raffi's Construction Co." />
+    <meta property="og:description" content="Честит рожден ден, Рафи!" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://mickey.sh/raffi/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <style>
+      html, body {
+        margin: 0; padding: 0; width: 100%; height: 100%;
+        overflow: hidden; overscroll-behavior: none;
+        background: #8fd3ff;
+        -webkit-user-select: none; user-select: none;
+        -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+        touch-action: none;
+      }
+      body { position: fixed; inset: 0; }
+      #game { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+      #boot {
+        position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+        font: 900 28px system-ui, sans-serif; color: #fff; text-shadow: 0 3px 0 #e07b00;
+        background: linear-gradient(#8fd3ff, #d7f1ff);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="boot"></div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
